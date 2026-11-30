@@ -130,6 +130,7 @@ function renderLanding({ stepsHtml, pricingHtml, faqHtml, tryHtml, calcHtml, foo
 <html lang="cs">
 <head>
   <meta charset="utf-8">
+  <meta name="google-adsense-account" content="ca-pub-8372177693491161">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   ${headExtra}
   <style>

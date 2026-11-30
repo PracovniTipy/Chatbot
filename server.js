@@ -3162,6 +3162,11 @@ aff.register(app);
 
 app.get("/google562cd178b70f9ab1.html", (req, res) => res.type("text/html").send("google-site-verification: google562cd178b70f9ab1.html"));
 
+// AdSense: oprávnění prodejci reklam (pro web BrosWars na subdoméně)
+app.get("/ads.txt", (req, res) => {
+  res.type("text/plain").send("google.com, pub-8372177693491161, DIRECT, f08c47fec0942fa0\n");
+});
+
 app.get("/robots.txt", (req, res) => {
   res.type("text/plain").send("User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /proxy/\nDisallow: /widget-preview\n\nSitemap: https://chatnelo.com/sitemap.xml\n");
 });
